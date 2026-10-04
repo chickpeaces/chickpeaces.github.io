@@ -14,7 +14,8 @@
 
 # Work Experience
 
-## U.S. Army
+## National Security Agency
+### U.S. Army
 
 *Sergeant - Cryptologic Linguist (MOS: 35P, Chinese Mandarin)*
 
